@@ -12,39 +12,41 @@ mode AUTO: akun=1 menu=Claim Daily, Auto All Tasks, Verify Single Task, Watch An
 
 
 ===== [1/1] Anida =====
-[1]Anida       |11:19:41 | 25-12-2026| login OK @anidasanvira | score=4860 rank=929
-[1]Anida       |11:19:41 | 25-12-2026| serverTime=2026-12-25T11:19:41.000Z local=2026-12-25T11:19:41.718Z
+[1]Anida       |10:49:13 | 26-12-2026| login OK @anidasanvira | score=4900 rank=917
+[1]Anida       |10:49:13 | 26-12-2026| serverTime=2026-12-26T10:49:12.000Z local=2026-12-26T10:49:13.449Z
 --> [1]Anida menjalankan: Claim Daily
-[1]Anida       |11:19:43 | 25-12-2026| daily: OK +10 poin score=4870
---> [1]Anida menjalankan: Auto All Tasks (3 pending)
-[1]Anida       |11:19:44 | 25-12-2026| [1/3] b7621dd0 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"b7621dd0-bade-4cfe-b746-9b38bfcbd42f","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"213631606489215 | proof=https://x.com/anidasanvira/status/2136421325458441379
-[1]Anida       |11:19:44 | 25-12-2026| delay 10s...
-[1]Anida       |11:19:56 | 25-12-2026| [2/3] ba340aa4 (repost) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"b7621dd0-bade-4cfe-b746-9b38bfcbd42f","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"213631606489215
-[1]Anida       |11:19:56 | 25-12-2026| delay 10s...
-[1]Anida       |11:20:07 | 25-12-2026| [3/3] 7f30de5a (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"b7621dd0-bade-4cfe-b746-9b38bfcbd42f","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"213631606489215 | proof=https://x.com/anidasanvira/status/2136421341970290859
-[1]Anida       |11:20:07 | 25-12-2026| mode auto: verify 1 task pertama (pakai --limit N untuk atur, atau jalan interaktif untuk pilih).
-[1]Anida       |11:20:09 | 25-12-2026| [1/1] b7621dd0 (reply) verify OK http=200 resp={"ok":true,"already":true,"points":10,"taskState":{"tasks":[{"id":"b7621dd0-bade-4cfe-b746-9b38bfcbd42f","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"2136316064892153 | proof=https://x.com/anidasanvira/status/2136421173292495556
+[1]Anida       |10:49:14 | 26-12-2026| daily: OK +10 poin score=4910
+--> [1]Anida menjalankan: Auto All Tasks (4 pending)
+[1]Anida       |10:49:15 | 26-12-2026| [1/4] 10af55bd (repost) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"10af55bd-5bfc-4f94-90cf-75205d55ed47","task_type":"repost","work_id":"","episode_id":"","title":"リツイート","description":"","target_post_id":"repost:213668
+[1]Anida       |10:49:15 | 26-12-2026| delay 10s...
+[1]Anida       |10:49:27 | 26-12-2026| [2/4] f566305b (reply) verify OK http=200 resp={"ok":true,"already":false,"points":20,"taskState":{"tasks":[{"id":"10af55bd-5bfc-4f94-90cf-75205d55ed47","task_type":"repost","work_id":"","episode_id":"","title":"リツイート","description":"","target_post_id":"repost:213668 | proof=https://x.com/anidasanvira/status/2136776083626572495
+[1]Anida       |10:49:27 | 26-12-2026| delay 10s...
+[1]Anida       |10:49:38 | 26-12-2026| [3/4] 2f2eb27b (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"10af55bd-5bfc-4f94-90cf-75205d55ed47","task_type":"repost","work_id":"","episode_id":"","title":"リツイート","description":"","target_post_id":"repost:213668 | proof=https://x.com/anidasanvira/status/2136776085051173883
+[1]Anida       |10:49:38 | 26-12-2026| delay 10s...
+[1]Anida       |10:49:49 | 26-12-2026| [4/4] d6ccadfc (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"10af55bd-5bfc-4f94-90cf-75205d55ed47","task_type":"repost","work_id":"","episode_id":"","title":"リツイート","description":"","target_post_id":"repost:213668 | proof=https://x.com/anidasanvira/status/2136775909128163324
+[1]Anida       |10:49:49 | 26-12-2026| mode auto: verify 1 task pertama (pakai --limit N untuk atur, atau jalan interaktif untuk pilih).
+[1]Anida       |10:49:50 | 26-12-2026| [1/1] 10af55bd (repost) verify OK http=200 resp={"ok":true,"already":true,"points":10,"taskState":{"tasks":[{"id":"10af55bd-5bfc-4f94-90cf-75205d55ed47","task_type":"repost","work_id":"","episode_id":"","title":"リツイート","description":"","target_post_id":"repost:2136681
 --> [1]Anida menjalankan: Watch Anime
-[1]Anida       |11:20:09 | 25-12-2026| watch: semua video sudah completed
+[1]Anida       |10:49:50 | 26-12-2026| watch: semua video sudah completed
 --> [1]Anida menjalankan: Read Article
-[1]Anida       |11:20:10 | 25-12-2026| news: 38/38 artikel selesai dibaca
-[1]Anida       |11:20:11 | 25-12-2026| mint eligibility: {"userId":"1850968936218763264","wallet":{"state":"registered","ready":true},"youtube":{"url":"https://www.youtube.com/@anidasanvira","status":"submitted","revision":"22a87ee4-f85f-4b4b-93cc-8d416914e
-[1]Anida       |11:20:11 | 25-12-2026| news: semua artikel sudah dibaca
+[1]Anida       |10:49:51 | 26-12-2026| news: 38/38 artikel selesai dibaca
+[1]Anida       |10:49:52 | 26-12-2026| mint eligibility: {"userId":"1850968936218763264","wallet":{"state":"registered","ready":true},"youtube":{"url":"https://www.youtube.com/@anidasanvira","status":"submitted","revision":"22a87ee4-f85f-4b4b-93cc-8d416914e
+[1]Anida       |10:49:52 | 26-12-2026| news: semua artikel sudah dibaca
 --> [1]Anida menjalankan: Quiz Anime
 --> [1]Anida menjalankan: Music Missions (realtime, bisa lama!)
-[1]Anida       |11:20:13 | 25-12-2026| music: kedua misi sudah tercapai, stop
-[1]Anida       |11:20:13 | 25-12-2026| mission music-listens-10: sudah diklaim
-[1]Anida       |11:20:13 | 25-12-2026| mission music-minutes-30: sudah diklaim
-[1]Anida       |11:20:13 | 25-12-2026| mission anime-completed-3: sudah diklaim
+[1]Anida       |10:49:53 | 26-12-2026| music: kedua misi sudah tercapai, stop
+[1]Anida       |10:49:53 | 26-12-2026| mission music-listens-10: sudah diklaim
+[1]Anida       |10:49:53 | 26-12-2026| mission music-minutes-30: sudah diklaim
+[1]Anida       |10:49:53 | 26-12-2026| mission anime-completed-3: sudah diklaim
 --> [1]Anida menjalankan: Claim Missions
-[1]Anida       |11:20:13 | 25-12-2026| mission music-listens-10: sudah diklaim
-[1]Anida       |11:20:13 | 25-12-2026| mission music-minutes-30: sudah diklaim
-[1]Anida       |11:20:13 | 25-12-2026| mission anime-completed-3: sudah diklaim
+[1]Anida       |10:49:53 | 26-12-2026| mission music-listens-10: sudah diklaim
+[1]Anida       |10:49:53 | 26-12-2026| mission music-minutes-30: sudah diklaim
+[1]Anida       |10:49:53 | 26-12-2026| mission anime-completed-3: sudah diklaim
 --> [1]Anida menjalankan: Check Eligibility
 
 --- eligibility [1]Anida ---
-  @anidasanvira | score=4860 rank=929
-  tasks    [########------------] 2/5
+  @anidasanvira | score=4900 rank=917
+  tasks    [#######-------------] 2/6
   mission  music-listens-10:      claimed
   mission  music-minutes-30:      claimed
   mission  anime-completed-3:     claimed
@@ -55,17 +57,17 @@ mode AUTO: akun=1 menu=Claim Daily, Auto All Tasks, Verify Single Task, Watch An
   mint: requirementsMet=false mintOpen=false discord=true
 
 --> [1]Anida menjalankan: Read Manga
-[1]Anida       |11:20:15 | 25-12-2026| manga: 0/13 chapter belum completed
+[1]Anida       |10:49:55 | 26-12-2026| manga: 0/13 chapter belum completed
 --> [1]Anida menjalankan: Get Gift
-[1]Anida       |11:20:17 | 25-12-2026| gift: 3/12 belum diterima
-[1]Anida       |11:20:19 | 25-12-2026| gift room-oshii-birthday-cake-20261202: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
-[1]Anida       |11:20:21 | 25-12-2026| gift room-hologram-projector-20261102: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
-[1]Anida       |11:20:24 | 25-12-2026| gift room-oshii-bottle-20261102: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
+[1]Anida       |10:49:57 | 26-12-2026| gift: 3/12 belum diterima
+[1]Anida       |10:49:57 | 26-12-2026| gift room-oshii-birthday-cake-20261202: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
+[1]Anida       |10:50:00 | 26-12-2026| gift room-hologram-projector-20261102: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
+[1]Anida       |10:50:02 | 26-12-2026| gift room-oshii-bottle-20261102: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
 --> [1]Anida menjalankan: Setup Profile
-[1]Anida       |11:20:26 | 25-12-2026| profile: bio="https://x.com/anidasanvira" fav=mony rewardAt=1791734960
-[1]Anida       |11:20:26 | 25-12-2026| profile: bonus sudah diklaim, skip
+[1]Anida       |10:50:05 | 26-12-2026| profile: bio="https://x.com/anidasanvira" fav=mony rewardAt=1791734960
+[1]Anida       |10:50:05 | 26-12-2026| profile: bonus sudah diklaim, skip
 --> [1]Anida menjalankan: Bind Wallet
-[1]Anida       |11:20:27 | 25-12-2026| wallet: sudah terikat Fbd5SE3Tug... (solana)
+[1]Anida       |10:50:05 | 26-12-2026| wallet: sudah terikat Fbd5SE3Tug... (solana)
 
 == RINGKASAN ==
-- Anida: daily=claimed | tasks OK 4/4 | misi klaim 0 (+0pt) | kuis benar 0 (+0pt) | watch 0/0 completed | musik 0 trek ~0s | artikel 0 dibaca | manga 0/13 completed | gift 0/12 diterima | profile - | wallet bound | mint req=false open=false
+- Anida: daily=claimed | tasks OK 5/5 | misi klaim 0 (+0pt) | kuis benar 0 (+0pt) | watch 0/0 completed | musik 0 trek ~0s | artikel 0 dibaca | manga 0/13 completed | gift 0/12 diterima | profile - | wallet bound | mint req=false open=false
